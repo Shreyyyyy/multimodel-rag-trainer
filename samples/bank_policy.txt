@@ -1,0 +1,41 @@
+--- Shrey BANK INTERNAL POLICY v2.0 ---
+
+SECTION 101. ANTI-MONEY LAUNDERING (AML) COMPLIANCE
+The Bank must implement a risk-based approach to AML. Every account must be screened against the OFAC sanctions list. Any transaction exceeding $10,000 USD must be reported via a Currency Transaction Report (CTR).
+[AML Protocol Details - Sub-topic A]
+The Bank is committed to the highest standards of Anti-Money Laundering (AML) and Counter-Terrorist Financing (CTF). The objective of the Policy is to prevent the Bank’s systems and products from being used for the purposes of money laundering or the financing of terrorism.
+[AML Protocol Details - Sub-topic B]
+To achieve this, the Bank has in place a comprehensive system of controls, including:
+1. Customer Due Diligence (CDD) and Enhanced Due Diligence (EDD) for high-risk customers.
+2. Ongoing monitoring of customer activity.
+3. Reporting of suspicious activity to the relevant authorities.
+4. Retention of records for at least seven years.
+
+SECTION 202. CUSTOMER DATA PRIVACY (CDP)
+The Bank follows GDPR and CCPA guidelines. Customer data is encrypted with AES-256 both at rest and in transit. Access to sensitive data is restricted via Role-Based Access Control (RBAC). 
+[Privacy Protocol - Implementation]
+1. Data minimization: We only collect what is strictly necessary.
+2. Transparency: Customers are informed of data processing activities.
+3. Rights of the customer: Access, rectification, and erasure (Right to be Forgotten).
+4. Security: All infrastructure is audited quarterly.
+
+SECTION 303. LOAN UNDERWRITING CRITERIA
+Loan approvals are based on the Debt-to-Income (DTI) ratio, Credit Score (FICO), and Loan-to-Value (LTV) ratio.
+- Residential Mortgage: Max DTI 43%, Min FICO 620.
+- Personal Loan: Max DTI 35%, Min FICO 680.
+- Commercial Credit: Requires 3 years of audited financials.
+
+SECTION 404. CYBERSECURITY INCIDENT RESPONSE
+In the event of a breach, the CSIRT (Cybersecurity Incident Response Team) will be mobilized within 15 minutes. All impacted customers must be notified within 72 hours.
+- Severity 1 (Critical): Total loss of data or services.
+- Severity 2 (High): Compromise of specific accounts.
+- Severity 3 (Medium): Malware detection on endpoints.
+
+[ADDITIONAL POLICIES CONTINUED...]
+- Ethical Lending Guidelines: No predatory lending.
+- Diversity and Inclusion: Fair employment practices.
+- Remote Work Policy: VPN required for all staff accessing bank networks.
+- Business Continuity Plan (BCP): Backup data stored in geographically disparate regions (NEBULA-1 and GALAXY-7 data centers).
+- Email communication: All outgoing emails must be signed with S/MIME.
+- Physical Security: Biometric access required for all server rooms.
+- Whistleblower Policy: Secure, anonymous portal for reporting ethics violations.

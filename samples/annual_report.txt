@@ -1,0 +1,59 @@
+Annual Financial Report – FY 2023
+
+EXECUTIVE SUMMARY
+
+The fiscal year 2023 marked a transformative period for GlobalTech Corp. Revenue grew 18.4%
+year-over-year reaching a record $4.2 billion driven by strong performance in the cloud services
+division. Operating income expanded by 22% to $840 million, reflecting improved operational
+efficiency and disciplined cost management across all business units.
+
+Net income attributable to shareholders reached $620 million, up from $510 million in FY 2022,
+resulting in earnings per share of $3.12 compared to $2.56 the prior year. The balance sheet
+remains robust with $1.8 billion in cash and liquid securities and a debt-to-equity ratio of 0.42.
+
+BUSINESS SEGMENTS
+
+1. Cloud Services
+Cloud services revenue jumped 34% to $1.9 billion, now representing 45% of total company
+revenue. The segment benefited from new enterprise contracts, expansion in the APAC region,
+and the successful launch of the DataCore AI platform in Q2 2023. Gross margins in this segment
+improved to 72%, up from 68% in FY 2022.
+
+2. Enterprise Software
+Enterprise software revenue rose 12% to $1.1 billion. Key growth drivers included the migration
+of legacy on-premise customers to the SaaS delivery model. The renewal rate for enterprise
+contracts remained strong at 94%, underlining the stickiness of the product suite.
+
+3. Hardware & Infrastructure
+Hardware revenue declined 4% to $820 million as supply-chain disruptions eased late in the year
+but customer spending on physical infrastructure remained cautious. Management expects a
+modest recovery in FY 2024 as the upgrade cycle for data-centre equipment resumes.
+
+4. Professional Services
+Professional services revenue grew 8% to $380 million, primarily from implementation and
+customisation projects tied to new cloud deployments. Headcount in this division increased
+by 310 employees to meet rising demand.
+
+RISK FACTORS
+
+Macroeconomic headwinds including elevated interest rates and currency-exchange volatility
+pose ongoing risks to international revenue. Increased competition in the cloud infrastructure
+market may compress margins. Regulatory changes in the European Union and in certain APAC
+markets regarding data sovereignty could require additional compliance investment.
+
+OUTLOOK
+
+For FY 2024, management guides:
+  • Revenue in the range of $4.7–$4.9 billion (12–16% growth)
+  • Operating margin expansion of 50–100 basis points
+  • Capital expenditure of approximately $350 million (primarily data-centre build-out)
+  • Continued share repurchases under the existing $500 million authorisation
+
+The board of directors approved a quarterly dividend of $0.28 per share, representing an 8%
+increase from the prior year's dividend level.
+
+CONCLUSION
+
+FY 2023 demonstrated that our multi-cloud strategy and disciplined execution are creating
+durable shareholder value. We enter FY 2024 with strong momentum, a healthy pipeline, and
+the operational muscle to sustain above-market growth.

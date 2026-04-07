@@ -1,0 +1,33 @@
+# ── Core web framework ────────────────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9          # needed for file upload parsing
+
+# ── Settings management ───────────────────────────────────────────────────────
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+faiss-cpu>=1.7.4                 # swap for faiss-gpu on GPU machines
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+sentence-transformers>=2.6.0
+torch>=2.2.0                     # required by sentence-transformers
+transformers>=4.39.0
+
+# ── Document parsing ─────────────────────────────────────────────────────────
+pdfplumber>=0.10.0               # PDF extraction
+python-docx>=1.1.0               # DOCX extraction
+openpyxl>=3.1.2                  # XLSX reading (pandas backend)
+pandas>=2.2.0
+numpy>=1.26.0
+einops>=0.7.0                    # required by nomic-embed-text custom model code
+
+# ── OCR & image processing ───────────────────────────────────────────────────
+Pillow>=10.2.0
+pytesseract>=0.3.10
+# NOTE: also install system dep:  sudo apt-get install -y tesseract-ocr
+
+# ── Optional / dev ────────────────────────────────────────────────────────────
+httpx>=0.27.0                    # for the example client script
+python-dotenv>=1.0.0             # .env support (used by pydantic-settings)

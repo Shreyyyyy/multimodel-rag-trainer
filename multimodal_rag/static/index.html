@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shrey | Multi-Modal RAG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌌</text></svg>">
+</head>
+
+<body class="dark-theme">
+    <div class="background-blur"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <span class="logo-emoji">🌌</span>
+                <span class="logo-text">Shrey <span>RAG</span></span>
+            </div>
+            <div class="stats-pills">
+                <div class="pill" id="index-stats">
+                    <span class="pulse"></span>
+                    <span id="doc-count">0 Docs</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="app-container">
+        <!-- Sidebar: File Ingestion -->
+        <aside class="sidebar glass">
+            <div class="sidebar-header">
+                <h2>Ingestion</h2>
+                <p>Upload PDFs, CSVs, Images, or Text</p>
+            </div>
+
+            <div class="upload-zone" id="drop-zone">
+                <input type="file" id="file-input" hidden multiple>
+                <div class="upload-icon">📤</div>
+                <p>Drag & Drop or <span>Browse</span></p>
+                <small>Supported: PDF, DOCX, CSV, XLSX, PNG, JPG</small>
+            </div>
+
+            <div class="ingestion-history" id="ingestion-history">
+                <!-- Ingestion items will appear here -->
+            </div>
+
+            <div id="doc-detail" class="glass" style="display:none; margin-top: 14px; padding: 12px;">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+                    <h3 style="margin:0;">Document details</h3>
+                    <button id="close-detail" class="send-btn" title="Close" style="width:38px; height:38px;">×</button>
+                </div>
+                <div id="doc-detail-body" style="margin-top:10px; font-size:0.85rem; color:#cbd5e1;"></div>
+                <div id="doc-chunks" style="margin-top:10px;"></div>
+            </div>
+
+            <!-- New: Global Pipeline Flowchart -->
+            <div id="pipeline-dashboard" class="pipeline-dashboard" style="display: none;">
+                <h3>Pipeline Flow</h3>
+                <div class="flow-container">
+                    <div class="flow-step" id="step-ingest">
+                        <div class="step-icon">📄</div>
+                        <span>Ingest</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step" id="step-chunk">
+                        <div class="step-icon">✂️</div>
+                        <span>Chunk</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step" id="step-embed">
+                        <div class="step-icon">🔢</div>
+                        <span>Embed</span>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step" id="step-index">
+                        <div class="step-icon">💾</div>
+                        <span>Index</span>
+                    </div>
+                </div>
+                <div class="pipeline-info" id="pipeline-info">
+                    Starting processing...
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content: Chat & Retrieval -->
+        <section class="main-content">
+            <div class="chat-area glass" id="chat-messages">
+                <div class="empty-state">
+                    <div class="empty-icon">🧠</div>
+                    <h1>Multi-Modal Intelligence</h1>
+                    <p>Index documents on the left and ask complex questions here.</p>
+                    <div class="example-queries">
+                        <button onclick="setQuery('Summarize the latest financial report')">Summarize report</button>
+                        <button onclick="setQuery('Show me revenue trends by region')">Revenue by region</button>
+                        <button onclick="setQuery('What are the key risk factors?')">Risk factors</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container glass">
+                <textarea id="query-input" placeholder="Ask a question about your documents..." rows="1"></textarea>
+                <button id="send-btn" class="send-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- Results Panel -->
+        <aside class="results-panel glass">
+            <div class="panel-header">
+                <h2>Retrieved Chunks</h2>
+                <div class="filter-badge" id="active-filter" style="display:none"></div>
+            </div>
+            <div class="chunks-container" id="chunks-container">
+                <div class="no-results">Retrieve content to see details</div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Full Context Modal -->
+    <div id="context-modal" class="modal">
+        <div class="modal-content glass">
+            <div class="modal-header">
+                <h3>Full LLM Context</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <pre id="modal-text"></pre>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
